@@ -1,0 +1,16 @@
+{
+  "name": "vanta-assistant",
+  "version": "1.0.0",
+  "description": "A JARVIS-style voice + vision AI assistant, self-hosted with your own Anthropic API key.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
